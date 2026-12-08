@@ -123,4 +123,4 @@ the community.
   <h6 align="middle">
 
 
-<sub>©2025 LEIGHTON AVANT-GARDE HAUS</sub>
+<sub>©2027 Leighton Dynamica</sub>
